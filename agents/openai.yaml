@@ -1,0 +1,14 @@
+interface:
+  display_name: Calorie Deficit Coach
+  short_description: Safe food-first calorie plans and nearby meal recommendations
+  default_prompt: Use $calorie-deficit-coach to create a safe calorie-deficit plan
+    and recommend suitable nearby food.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
